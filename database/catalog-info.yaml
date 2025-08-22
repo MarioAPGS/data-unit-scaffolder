@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Location
+metadata:
+  name: finances-locations
+  description: List al finances files to configure the backstage catalog
+spec:
+  targets:
+    - ./backstage/backstage-identities.yml
+    - ./backstage/backstage-template.yml
+    - ./backstage/backstage-databases.yml
+    - ./backstage/backstage-dashboards.yml
+    
